@@ -1,0 +1,26 @@
+# Virtual environment and IDE settings
+.venv/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Download caches
+.cache/
+
+# Model weights and checkpoints
+*.pt
+*.weights.h5
+
+# Generated training arrays
+*.bin
+*.npy
+
+# Downloaded datasets
+data/
+
+# Local secrets
+.env
+.env.*
+!.env.example
